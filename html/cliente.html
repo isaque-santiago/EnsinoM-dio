@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva da Arena</title>
+  <link rel="stylesheet" href="../css/cliente.css">
+  <link rel="icon" href="../imgs/icon.png" type="image/x-icon">
+</head>
+<body>
+
+  <div class="form-box">
+    <h2>Reservar Horário</h2>
+    <form action="../php/reservar.php" action="../php/upload.php" method="POST" enctype="multipart/form-data">
+      <label class="nome" for="nome">Seu Nome:</label>
+      <input type="text" name="nome" id="nome" required>
+
+      <label class="dtr" for="data">Data da Reserva:</label>
+      <input type="date" name="dataR" id="data" required>
+
+      <label class="hrr" for="hora">Horário da ínicio:</label>
+      <input type="time" name="horaI" id="hora1" required><br>
+
+      <label class="hrr" for="hora">Horário da término:</label>
+      <input type="time" name="horaT" id="hora2" required>
+
+      <input type="file" name="arquivo" required>
+
+      <input type="submit" value="Enviar Reserva">
+    </form>
+    <div class="msg">
+      <p><a class="vl" href="pgdet.html">Voltar para a página anterior</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<?php
+session_start();
+include 'conexão.php';
+
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+    $email = $_POST['email'];
+    $senha = $_POST['senha'];
+
+    $sql = "SELECT email, senha FROM cadastroadmin WHERE email = ?";
+    $stmt = $conn->prepare($sql);
+    $stmt->bind_param("s", $email);
+    $stmt->execute();
+    $result = $stmt->get_result();
+
+    if ($result->num_rows == 1) {
+        $user = $result->fetch_assoc();
+        if ($senha === $user['senha']) { 
+            $_SESSION['email'] = $user['email'];
+            header("Location: ../html/admin.html");
+            exit();
+        } else {
+            echo "Senha incorreta!";
+        }
+    } else {
+        echo "Usuário não encontrado!";
+    }
+    $stmt->close();
+    $conn->close();
+}
+?>

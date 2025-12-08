@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #1e3d59;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .voltar-btn {
+    margin: 20px;
+  }
+  
+  .voltar-btn a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #ccc;
+    color: #1e3d59;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .voltar-btn a:hover {
+    background-color: #bbb;
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  .reserva {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+  
+  .reserva h3 {
+    margin-top: 0;
+    color: #1e3d59;
+  }
+  
+  .btn {
+    padding: 8px 12px;
+    border: none;
+    color: white;
+    margin-right: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .aprovar {
+    background-color: #2ecc71;
+  }
+  
+  .recusar {
+    background-color: #e74c3c;
+  }
+  

@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f3f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1e3d59;
+}
+
+.button-link {
+  display: block;
+  background-color: #3c6e71;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+
+.button-link:hover {
+  background-color: #284b63;
+}
+
+.cadastro-box {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.cadastro-box a {
+  display: inline-block;
+  margin-top: 8px;
+  background-color: #1e3d59;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.cadastro-box a:hover {
+  background-color: #142a3b;
+}
+
+.p {
+  color: #1e3d59;
+}
+
+
