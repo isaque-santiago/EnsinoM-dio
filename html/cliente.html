@@ -6,13 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Reserva da Arena</title>
   <link rel="stylesheet" href="../css/cliente.css">
+  <link rel="stylesheet" href="../css/theme.css">
   <link rel="icon" href="../imgs/icon.png" type="image/x-icon">
 </head>
 <body>
 
   <div class="form-box">
     <h2>Reservar Horário</h2>
-    <form action="../php/reservar.php" action="../php/upload.php" method="POST" enctype="multipart/form-data">
+    <form action="../php/reservar.php" method="POST" enctype="multipart/form-data">
       <label class="nome" for="nome">Seu Nome:</label>
       <input type="text" name="nome" id="nome" required>
 
@@ -25,7 +26,7 @@
       <label class="hrr" for="hora">Horário da término:</label>
       <input type="time" name="horaT" id="hora2" required>
 
-      <input type="file" name="arquivo" required>
+      <input type="file" name="arquivo" accept="image/jpeg,image/png,image/webp,application/pdf" required>
 
       <input type="submit" value="Enviar Reserva">
     </form>

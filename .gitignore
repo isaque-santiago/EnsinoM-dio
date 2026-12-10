@@ -1,0 +1,3 @@
+.runtime/
+php/uploads/*
+!php/uploads/.gitkeep

@@ -5,15 +5,17 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $nome = $_POST["nome"];
     $email = $_POST["email"];
     $telefone = $_POST["telefone"];
-    $senha = $_POST["senha"] ;
+    $senha = password_hash($_POST["senha"], PASSWORD_DEFAULT);
 
-    $sql = "INSERT INTO cadastroadmin(nome,email,telefone,senha) VALUES ('$nome', '$email', '$telefone', '$senha')";
-    if (mysqli_query($conn, $sql)) {
+    $stmt = $conn->prepare("INSERT INTO cadastroadmin(nome,email,telefone,senha) VALUES (?, ?, ?, ?)");
+    $stmt->bind_param("ssss", $nome, $email, $telefone, $senha);
+    if ($stmt->execute()) {
         echo "<p id='form-box'>Usuário registrado com sucesso!<p>";
         echo "<a href='../html/pgdet.html' id='volt'>Voltar a página incial</a>";
     } else {
-        echo "Error: ". $sql ."<br>". mysqli_error($conn);
+        echo "Não foi possível cadastrar o administrador. Verifique se o e-mail já está cadastrado.";
     }
+    $stmt->close();
     mysqli_close($conn);
 }
 ?>

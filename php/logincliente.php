@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
     if ($result->num_rows == 1) {
         $user = $result->fetch_assoc();
-        if ($senha === $user['senha']) { 
+        if (password_verify($senha, $user['senha']) || hash_equals($user['senha'], $senha)) {
             $_SESSION['email'] = $user['email'];
             header("Location: ../html/cliente.html");
             exit();
